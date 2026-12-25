@@ -1,0 +1,25 @@
+{
+  "name": "yell-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Why search the web when you can yell at it? Add ! at the end of your search and Yell takes you to the first non-sponsored result.",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "audit": "npm audit --audit-level=high",
+    "check": "biome check .",
+    "format": "biome format --write .",
+    "lint": "biome lint .",
+    "package": "node scripts/package-extension.cjs",
+    "test": "node --test",
+    "test:e2e": "node tests/e2e/extension.e2e.cjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "fflate": "0.8.4",
+    "jsdom": "^31.3.0",
+    "playwright-core": "1.58.0"
+  }
+}

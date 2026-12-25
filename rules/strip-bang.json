@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.uk/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.in/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.jp/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.kr/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.nz/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.za/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.id/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.il/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.co\\.th/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.au/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.br/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.mx/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.ar/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.co/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.pe/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.ph/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.sg/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.my/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.hk/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.tw/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.tr/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.vn/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.sa/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.eg/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.pk/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.ng/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.com\\.ua/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.de/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.fr/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.es/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.it/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.nl/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.be/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.at/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 36,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.ch/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 37,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.se/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 38,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.no/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 39,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.dk/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.fi/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 41,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.ie/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 42,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.pt/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 43,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.pl/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 44,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.cz/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 45,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.ro/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 46,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.gr/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 47,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.hu/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 48,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.sk/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 49,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.bg/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 50,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.hr/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 51,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.si/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 52,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.rs/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 53,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.lt/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 54,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.lv/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 55,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.ee/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 56,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.lu/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 57,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.is/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 58,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:www\\.)?google\\.cat/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 59,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://(?:(?:html|lite)\\.)?duckduckgo\\.com/(?:(?:html|lite)/?)?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 60,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "\\1\\2\\3#yell"
+      }
+    },
+    "condition": {
+      "regexFilter": "^(https://search\\.brave\\.com/search/?\\?)((?:[^#]*&)?q=(?:%(?:2[02-9A-Fa-f]|[013-9A-Fa-f][0-9A-Fa-f])|[^%!&#])+)(?:(?:!|%21)(?:\\+|%20)*)+([&#][^#]*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]
